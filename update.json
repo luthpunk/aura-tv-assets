@@ -1,8 +1,8 @@
 {
-  "versionCode": 99,
+  "versionCode": 100,
   "versionName": "1.2.7",
   "apkUrl": "https://github.com/luthpunk/aura-tv-assets/releases/download/app-update/aura-tv-release.apk",
-  "sha256": "11381859a783eebb44cf7cab885d04457da7fb61dfd50383feaea64606c152dc",
-  "fileSize": 7547241,
+  "sha256": "0cfb86c851d0e6afad53ffbac1bafaa9b1af2574458f96fd40cd96f1cb44c7e6",
+  "fileSize": 7547254,
   "changelog": "• Perbaikan server"
 }
