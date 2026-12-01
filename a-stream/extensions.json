@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "1.0.0",
+  "repoName": "A Stream Official",
+  "updatedAt": "2026-12-01",
+  "extensions": [
+    {
+      "id": "vidsrc",
+      "name": "VidSrc",
+      "category": "Global",
+      "note": null,
+      "idType": "tmdb",
+      "movieOnly": false,
+      "cleanUserAgent": false,
+      "colorParam": null,
+      "colorWithHash": false,
+      "langParam": "ds_lang",
+      "params": {
+        "autoplay": "1"
+      },
+      "movieUrlTemplate": "https://vsembed.su/embed/movie/{id}",
+      "tvUrlTemplate": "https://vsembed.su/embed/tv/{id}/{season}/{ep}",
+      "enabledByDefault": true
+    },
+    {
+      "id": "devideosrc",
+      "name": "DeVideoSrc",
+      "category": "Global",
+      "note": "IMDb",
+      "idType": "imdb",
+      "movieOnly": false,
+      "cleanUserAgent": false,
+      "colorParam": "color",
+      "colorWithHash": true,
+      "langParam": null,
+      "params": {
+        "autoplay": "1",
+        "muted": "0"
+      },
+      "movieUrlTemplate": "https://devideosrc.co/custom/movie/{id}",
+      "tvUrlTemplate": "https://devideosrc.co/custom/serial/{id}/{season}/{ep}",
+      "enabledByDefault": true
+    },
+    {
+      "id": "vidlink",
+      "name": "VidLink",
+      "category": "Global",
+      "note": null,
+      "idType": "tmdb",
+      "movieOnly": false,
+      "cleanUserAgent": true,
+      "colorParam": "primaryColor",
+      "colorWithHash": false,
+      "langParam": null,
+      "params": {
+        "autoplay": "true",
+        "title": "true"
+      },
+      "movieUrlTemplate": "https://vidlink.pro/movie/{id}",
+      "tvUrlTemplate": "https://vidlink.pro/tv/{id}/{season}/{ep}",
+      "enabledByDefault": true
+    },
+    {
+      "id": "2embed",
+      "name": "2Embed",
+      "category": "Global",
+      "note": null,
+      "idType": "tmdb",
+      "movieOnly": false,
+      "cleanUserAgent": true,
+      "colorParam": null,
+      "colorWithHash": false,
+      "langParam": null,
+      "params": {},
+      "movieUrlTemplate": "https://www.2embed.cc/embed/{id}",
+      "tvUrlTemplate": "https://www.2embed.cc/embedtv/{id}&s={season}&e={ep}",
+      "enabledByDefault": true
+    },
+    {
+      "id": "nontongo",
+      "name": "NontonGo",
+      "category": "Indonesia",
+      "note": "ID Friendly",
+      "idType": "tmdb",
+      "movieOnly": false,
+      "cleanUserAgent": true,
+      "colorParam": null,
+      "colorWithHash": false,
+      "langParam": null,
+      "params": {},
+      "movieUrlTemplate": "https://nontongo.win/embed/movie/{id}",
+      "tvUrlTemplate": "https://nontongo.win/embed/tv/{id}/{season}/{ep}",
+      "enabledByDefault": true
+    },
+    {
+      "id": "autoembed",
+      "name": "AutoEmbed",
+      "category": "Global",
+      "note": "Multi Server",
+      "idType": "tmdb",
+      "movieOnly": false,
+      "cleanUserAgent": true,
+      "colorParam": null,
+      "colorWithHash": false,
+      "langParam": null,
+      "params": {},
+      "movieUrlTemplate": "https://autoembed.me/movie/tmdb/{id}",
+      "tvUrlTemplate": "https://autoembed.me/tv/tmdb/{id}-{season}-{ep}",
+      "enabledByDefault": true
+    },
+    {
+      "id": "vidzee",
+      "name": "Vidzee",
+      "category": "Global",
+      "note": null,
+      "idType": "tmdb",
+      "movieOnly": false,
+      "cleanUserAgent": true,
+      "colorParam": null,
+      "colorWithHash": false,
+      "langParam": null,
+      "params": {},
+      "movieUrlTemplate": "https://player.vidzee.wtf/embed/movie/{id}",
+      "tvUrlTemplate": "https://player.vidzee.wtf/embed/tv/{id}/{season}/{ep}",
+      "enabledByDefault": true
+    },
+    {
+      "id": "vidrock",
+      "name": "VidRock",
+      "category": "Global",
+      "note": null,
+      "idType": "tmdb",
+      "movieOnly": false,
+      "cleanUserAgent": true,
+      "colorParam": null,
+      "colorWithHash": false,
+      "langParam": null,
+      "params": {},
+      "movieUrlTemplate": "https://vidrock.net/movie/{id}",
+      "tvUrlTemplate": "https://vidrock.net/tv/{id}/{season}/{ep}",
+      "enabledByDefault": true
+    },
+    {
+      "id": "vidsrc_sh",
+      "name": "VidSrc.sh",
+      "category": "Global",
+      "note": null,
+      "idType": "tmdb",
+      "movieOnly": false,
+      "cleanUserAgent": false,
+      "colorParam": null,
+      "colorWithHash": false,
+      "langParam": "ds_lang",
+      "params": {
+        "autoplay": "1"
+      },
+      "movieUrlTemplate": "https://vidsrc.sh/embed/movie?tmdb={id}",
+      "tvUrlTemplate": "https://vidsrc.sh/embed/tv?tmdb={id}&season={season}&episode={ep}",
+      "enabledByDefault": true
+    }
+  ]
+}
