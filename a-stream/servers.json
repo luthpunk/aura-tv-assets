@@ -1,20 +1,27 @@
 {
-  "version": 1,
+  "version": 2,
   "globalOrder": [
-    "vidfast",
-    "mapple",
     "vidlink",
+    "vidfast",
+    "vidzee",
     "cinemaos",
-    "vidzee"
+    "mapple"
   ],
   "indonesiaOrder": [
     "vidzee",
-    "vidfast",
-    "mapple",
     "vidlink",
-    "cinemaos"
+    "vidfast",
+    "cinemaos",
+    "mapple"
   ],
   "servers": [
+    {
+      "id": "vidlink",
+      "name": "VidLink",
+      "tagline": "Tercepat \u00b7 HD DASH",
+      "movieUrl": "https://vidlink.pro/movie/{id}?autoplay=true",
+      "tvUrl": "https://vidlink.pro/tv/{id}/{season}/{episode}?autoplay=true"
+    },
     {
       "id": "vidfast",
       "name": "VidFast",
@@ -23,18 +30,11 @@
       "tvUrl": "https://vidfast.vc/tv/{id}/{season}/{episode}?autoPlay=true"
     },
     {
-      "id": "mapple",
-      "name": "Mapple",
-      "tagline": "HD \u00b7 Clean",
-      "movieUrl": "https://mapple.fun/watch/movie/{id}",
-      "tvUrl": "https://mapple.fun/watch/tv/{id}-{season}-{episode}"
-    },
-    {
-      "id": "vidlink",
-      "name": "VidLink",
-      "tagline": "HD \u00b7 DASH",
-      "movieUrl": "https://vidlink.pro/movie/{id}?autoplay=true",
-      "tvUrl": "https://vidlink.pro/tv/{id}/{season}/{episode}?autoplay=true"
+      "id": "vidzee",
+      "name": "Vidzee",
+      "tagline": "Cepat \u00b7 Audio Asli ID",
+      "movieUrl": "https://player.vidzee.wtf/embed/movie/{id}",
+      "tvUrl": "https://player.vidzee.wtf/embed/tv/{id}/{season}/{episode}"
     },
     {
       "id": "cinemaos",
@@ -44,11 +44,11 @@
       "tvUrl": "https://cinemaos.tech/player/{id}/{season}/{episode}"
     },
     {
-      "id": "vidzee",
-      "name": "Vidzee",
-      "tagline": "Asia \u00b7 Audio Asli ID",
-      "movieUrl": "https://player.vidzee.wtf/embed/movie/{id}",
-      "tvUrl": "https://player.vidzee.wtf/embed/tv/{id}/{season}/{episode}"
+      "id": "mapple",
+      "name": "Mapple",
+      "tagline": "Cadangan",
+      "movieUrl": "https://mapple.fun/watch/movie/{id}",
+      "tvUrl": "https://mapple.fun/watch/tv/{id}-{season}-{episode}"
     }
   ]
 }
