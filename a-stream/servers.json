@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "globalOrder": [
+    "vidfast",
+    "mapple",
+    "vidlink",
+    "cinemaos",
+    "vidzee"
+  ],
+  "indonesiaOrder": [
+    "vidzee",
+    "vidfast",
+    "mapple",
+    "vidlink",
+    "cinemaos"
+  ],
+  "servers": [
+    {
+      "id": "vidfast",
+      "name": "VidFast",
+      "tagline": "HD \u00b7 Multi Server",
+      "movieUrl": "https://vidfast.vc/movie/{id}?autoPlay=true",
+      "tvUrl": "https://vidfast.vc/tv/{id}/{season}/{episode}?autoPlay=true"
+    },
+    {
+      "id": "mapple",
+      "name": "Mapple",
+      "tagline": "HD \u00b7 Clean",
+      "movieUrl": "https://mapple.fun/watch/movie/{id}",
+      "tvUrl": "https://mapple.fun/watch/tv/{id}-{season}-{episode}"
+    },
+    {
+      "id": "vidlink",
+      "name": "VidLink",
+      "tagline": "HD \u00b7 DASH",
+      "movieUrl": "https://vidlink.pro/movie/{id}?autoplay=true",
+      "tvUrl": "https://vidlink.pro/tv/{id}/{season}/{episode}?autoplay=true"
+    },
+    {
+      "id": "cinemaos",
+      "name": "CinemaOS",
+      "tagline": "HD \u00b7 Alternatif",
+      "movieUrl": "https://cinemaos.tech/player/{id}",
+      "tvUrl": "https://cinemaos.tech/player/{id}/{season}/{episode}"
+    },
+    {
+      "id": "vidzee",
+      "name": "Vidzee",
+      "tagline": "Asia \u00b7 Audio Asli ID",
+      "movieUrl": "https://player.vidzee.wtf/embed/movie/{id}",
+      "tvUrl": "https://player.vidzee.wtf/embed/tv/{id}/{season}/{episode}"
+    }
+  ]
+}
