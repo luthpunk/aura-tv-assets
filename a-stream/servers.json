@@ -1,54 +1,45 @@
 {
-  "version": 2,
+  "version": 3,
   "globalOrder": [
     "vidlink",
     "vidfast",
     "vidzee",
-    "cinemaos",
-    "mapple"
+    "vidnest"
   ],
   "indonesiaOrder": [
     "vidzee",
     "vidlink",
     "vidfast",
-    "cinemaos",
-    "mapple"
+    "vidnest"
   ],
   "servers": [
     {
       "id": "vidlink",
       "name": "VidLink",
-      "tagline": "Tercepat \u00b7 HD DASH",
+      "tagline": "Tercepat · HD DASH",
       "movieUrl": "https://vidlink.pro/movie/{id}?autoplay=true",
       "tvUrl": "https://vidlink.pro/tv/{id}/{season}/{episode}?autoplay=true"
     },
     {
       "id": "vidfast",
       "name": "VidFast",
-      "tagline": "HD \u00b7 Multi Server",
+      "tagline": "HD · Multi Server",
       "movieUrl": "https://vidfast.vc/movie/{id}?autoPlay=true",
       "tvUrl": "https://vidfast.vc/tv/{id}/{season}/{episode}?autoPlay=true"
     },
     {
       "id": "vidzee",
       "name": "Vidzee",
-      "tagline": "Cepat \u00b7 Audio Asli ID",
+      "tagline": "Cepat · Audio Asli ID",
       "movieUrl": "https://player.vidzee.wtf/embed/movie/{id}",
       "tvUrl": "https://player.vidzee.wtf/embed/tv/{id}/{season}/{episode}"
     },
     {
-      "id": "cinemaos",
-      "name": "CinemaOS",
-      "tagline": "HD \u00b7 Alternatif",
-      "movieUrl": "https://cinemaos.tech/player/{id}",
-      "tvUrl": "https://cinemaos.tech/player/{id}/{season}/{episode}"
-    },
-    {
-      "id": "mapple",
-      "name": "Mapple",
-      "tagline": "Cadangan",
-      "movieUrl": "https://mapple.fun/watch/movie/{id}",
-      "tvUrl": "https://mapple.fun/watch/tv/{id}-{season}-{episode}"
+      "id": "vidnest",
+      "name": "VidNest",
+      "tagline": "Ringan · Movie, TV & Anime",
+      "movieUrl": "https://vidnest.fun/movie/{id}",
+      "tvUrl": "https://vidnest.fun/tv/{id}/{season}/{episode}"
     }
   ]
 }
