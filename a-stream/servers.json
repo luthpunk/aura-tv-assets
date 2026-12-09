@@ -1,5 +1,9 @@
 {
-  "version": 3,
+  "version": 4,
+  "enabled": true,
+  "minVersionCode": 1,
+  "noticeMessage": "",
+  "updateUrl": "https://github.com/luthpunk/a-stream/releases/tag/latest",
   "globalOrder": [
     "vidlink",
     "vidfast",
