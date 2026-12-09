@@ -1,19 +1,17 @@
 {
-  "version": 5,
+  "version": 6,
   "enabled": true,
   "minVersionCode": 1,
   "noticeMessage": "",
   "updateUrl": "https://github.com/luthpunk/a-stream/releases/tag/latest",
   "globalOrder": [
     "vidnest",
-    "vidfast",
     "vidlink",
     "vidzee"
   ],
   "indonesiaOrder": [
     "vidzee",
     "vidnest",
-    "vidfast",
     "vidlink"
   ],
   "servers": [
@@ -23,13 +21,6 @@
       "tagline": "Resolusi Lengkap · Movie, TV & Anime",
       "movieUrl": "https://vidnest.fun/movie/{id}",
       "tvUrl": "https://vidnest.fun/tv/{id}/{season}/{episode}"
-    },
-    {
-      "id": "vidfast",
-      "name": "VidFast",
-      "tagline": "HD · Multi Server",
-      "movieUrl": "https://vidfast.vc/movie/{id}?autoPlay=true",
-      "tvUrl": "https://vidfast.vc/tv/{id}/{season}/{episode}?autoPlay=true"
     },
     {
       "id": "vidlink",
