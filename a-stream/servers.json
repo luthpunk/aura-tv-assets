@@ -1,18 +1,16 @@
 {
-  "version": 6,
+  "version": 7,
   "enabled": true,
   "minVersionCode": 1,
   "noticeMessage": "",
   "updateUrl": "https://github.com/luthpunk/a-stream/releases/tag/latest",
   "globalOrder": [
     "vidnest",
-    "vidlink",
-    "vidzee"
+    "vidlink"
   ],
   "indonesiaOrder": [
-    "vidzee",
-    "vidnest",
-    "vidlink"
+    "vidlink",
+    "vidnest"
   ],
   "servers": [
     {
@@ -28,13 +26,6 @@
       "tagline": "Cepat · HD DASH",
       "movieUrl": "https://vidlink.pro/movie/{id}?autoplay=true",
       "tvUrl": "https://vidlink.pro/tv/{id}/{season}/{episode}?autoplay=true"
-    },
-    {
-      "id": "vidzee",
-      "name": "Vidzee",
-      "tagline": "Cepat · Audio Asli ID",
-      "movieUrl": "https://player.vidzee.wtf/embed/movie/{id}",
-      "tvUrl": "https://player.vidzee.wtf/embed/tv/{id}/{season}/{episode}"
     }
   ]
 }
