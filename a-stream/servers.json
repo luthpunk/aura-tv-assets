@@ -1,28 +1,28 @@
 {
-  "version": 4,
+  "version": 5,
   "enabled": true,
   "minVersionCode": 1,
   "noticeMessage": "",
   "updateUrl": "https://github.com/luthpunk/a-stream/releases/tag/latest",
   "globalOrder": [
-    "vidlink",
+    "vidnest",
     "vidfast",
-    "vidzee",
-    "vidnest"
+    "vidlink",
+    "vidzee"
   ],
   "indonesiaOrder": [
     "vidzee",
-    "vidlink",
+    "vidnest",
     "vidfast",
-    "vidnest"
+    "vidlink"
   ],
   "servers": [
     {
-      "id": "vidlink",
-      "name": "VidLink",
-      "tagline": "Tercepat · HD DASH",
-      "movieUrl": "https://vidlink.pro/movie/{id}?autoplay=true",
-      "tvUrl": "https://vidlink.pro/tv/{id}/{season}/{episode}?autoplay=true"
+      "id": "vidnest",
+      "name": "VidNest",
+      "tagline": "Resolusi Lengkap · Movie, TV & Anime",
+      "movieUrl": "https://vidnest.fun/movie/{id}",
+      "tvUrl": "https://vidnest.fun/tv/{id}/{season}/{episode}"
     },
     {
       "id": "vidfast",
@@ -32,18 +32,18 @@
       "tvUrl": "https://vidfast.vc/tv/{id}/{season}/{episode}?autoPlay=true"
     },
     {
+      "id": "vidlink",
+      "name": "VidLink",
+      "tagline": "Cepat · HD DASH",
+      "movieUrl": "https://vidlink.pro/movie/{id}?autoplay=true",
+      "tvUrl": "https://vidlink.pro/tv/{id}/{season}/{episode}?autoplay=true"
+    },
+    {
       "id": "vidzee",
       "name": "Vidzee",
       "tagline": "Cepat · Audio Asli ID",
       "movieUrl": "https://player.vidzee.wtf/embed/movie/{id}",
       "tvUrl": "https://player.vidzee.wtf/embed/tv/{id}/{season}/{episode}"
-    },
-    {
-      "id": "vidnest",
-      "name": "VidNest",
-      "tagline": "Ringan · Movie, TV & Anime",
-      "movieUrl": "https://vidnest.fun/movie/{id}",
-      "tvUrl": "https://vidnest.fun/tv/{id}/{season}/{episode}"
     }
   ]
 }
