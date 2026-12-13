@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "enabled": true,
+  "minVersionCode": 1,
+  "latestVersionCode": 2,
+  "latestVersionName": "1.1.0",
+  "apkUrl": "",
+  "updateUrl": "https://github.com/luthpunk/anime-in/releases/tag/latest",
+  "changelog": "Server 1 Samehadaku (HLS instan), Hybrid Auto-Fallback, Remote Control & In-App Auto-Update.",
+  "noticeMessage": "",
+  "antiResellNotice": "AuraNime 100% GRATIS \u2014 jika Anda membeli aplikasi ini, Anda tertipu.",
+  "servers": [
+    {
+      "id": "samehadaku",
+      "label": "Server 1",
+      "baseUrl": "https://v2.samehadaku.how/",
+      "fallbacks": [
+        "https://samehadaku.care/",
+        "https://samehadaku.li/"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "anoboy",
+      "label": "Server 2",
+      "baseUrl": "https://anoboy.be/",
+      "fallbacks": [
+        "https://anoboy.be/"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "otakudesu",
+      "label": "Server 3",
+      "baseUrl": "https://otakudesu.blog/",
+      "fallbacks": [
+        "https://otakudesu.cloud/",
+        "https://otakudesu.lol/"
+      ],
+      "enabled": true
+    }
+  ]
+}
