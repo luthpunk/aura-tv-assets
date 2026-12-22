@@ -1,0 +1,1619 @@
+{
+  "channels": [
+    {
+      "name": "RCTI",
+      "tvg_id": "RCTI",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "MNCTV",
+      "tvg_id": "MNCTV",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "GTV",
+      "tvg_id": "GTV",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "iNews",
+      "tvg_id": "iNews",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "TRANS 7 HD",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "TRANS TV HD",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "INDOSIAR HD",
+      "tvg_id": "Indosiar.id",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "SCTV HD",
+      "tvg_id": "SCTV.id",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "MOJI TV",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "TVOne",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "ANTV HD",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "MDTV",
+      "tvg_id": "MDTV.id",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "KOMPAS TV",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "METRO TV",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "RTV",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "TVRI Nasional",
+      "tvg_id": "TVRINasional.id",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "GARUDA TV",
+      "tvg_id": "GarudaTV.id",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "NUSANTARA TV",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "INDONESIANA TV",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "BTV",
+      "tvg_id": "BTV",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "Berita Satu",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "BN Channel",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "Jowo TV",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "Hanacaraka TV",
+      "tvg_id": "Hanacaraka TV",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "Magna Channel",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "CNN Indonesia",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "SIN PO TV 1",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "IDX Channel",
+      "tvg_id": "IDXChannel.id@SD",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "SindoNews",
+      "tvg_id": "SindoNews",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "TVRI World",
+      "tvg_id": "TVRIWorld.id",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "Jak TV",
+      "tvg_id": "JakTV.id",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "Jawa Pos TV",
+      "tvg_id": "JawaPosTV.id",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "Oxygen TV",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "Vision Prime",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "DAAI TV",
+      "tvg_id": "",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "Eat n Go",
+      "tvg_id": "EatNGo.id@SD",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "TVR Parlemen",
+      "tvg_id": "TVRParlemen.id",
+      "group": "INDONESIA"
+    },
+    {
+      "name": "TVRI Sport",
+      "tvg_id": "TVRISport.id@SD",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Soccer Channel",
+      "tvg_id": "SoccerChannel.id",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Sportstars",
+      "tvg_id": "Sportstars.id",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Sportstars 2",
+      "tvg_id": "Sportstars2.id",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Sportstars 3",
+      "tvg_id": "Sportstars3.id",
+      "group": "SPORTS"
+    },
+    {
+      "name": "MotoGP Channel",
+      "tvg_id": "MotoGP.Channel",
+      "group": "SPORTS"
+    },
+    {
+      "name": "SPOTV",
+      "tvg_id": "SPOTV.my",
+      "group": "SPORTS"
+    },
+    {
+      "name": "SPOTV 2",
+      "tvg_id": "SPOTV2.my",
+      "group": "SPORTS"
+    },
+    {
+      "name": "SPOTV Prime",
+      "tvg_id": "SPOTVPrime",
+      "group": "SPORTS"
+    },
+    {
+      "name": "SBS Sports",
+      "tvg_id": "SBSSports.kr",
+      "group": "SPORTS"
+    },
+    {
+      "name": "beIN Sports 1",
+      "tvg_id": "beINSports1.qa",
+      "group": "SPORTS"
+    },
+    {
+      "name": "beIN Sports 2",
+      "tvg_id": "beINSports2.qa",
+      "group": "SPORTS"
+    },
+    {
+      "name": "beIN Sports 3",
+      "tvg_id": "beINSports3.qa",
+      "group": "SPORTS"
+    },
+    {
+      "name": "beIN Sports 1 AU",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "beIN Sports 2 AU",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "beIN Sports 3 AU",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "beIN Sports USA",
+      "tvg_id": "beINSportsUSA",
+      "group": "SPORTS"
+    },
+    {
+      "name": "beIN Sports Xtra US",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "beIN Sports Xtra Español US",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Sky Sport Bundesliga",
+      "tvg_id": "SkySportBundesliga.de",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Premier Sports 1",
+      "tvg_id": "PremierSports1.uk",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Premier Sports 2",
+      "tvg_id": "PremierSports2.uk",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Premier Sports 3",
+      "tvg_id": "PremierSports3.uk",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Premier Sports 4",
+      "tvg_id": "PremierSports4.uk",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Premier Sports 5",
+      "tvg_id": "PremierSports5.uk",
+      "group": "SPORTS"
+    },
+    {
+      "name": "SportTV 1",
+      "tvg_id": "SportTV1.pt",
+      "group": "SPORTS"
+    },
+    {
+      "name": "SportTV 2",
+      "tvg_id": "SportTV2.pt",
+      "group": "SPORTS"
+    },
+    {
+      "name": "SportTV 3",
+      "tvg_id": "SportTV3.pt",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Fubo Sports 1",
+      "tvg_id": "FuboSportsNetwork.ca",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Fubo Sports 2",
+      "tvg_id": "FuboSportsNetwork.us@HD",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Fubo Sports 3",
+      "tvg_id": "FuboSportsNetwork.us@HD",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Fubo Sports 4",
+      "tvg_id": "FuboSportsNetwork.ca",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Nova Sport 1",
+      "tvg_id": "NovaSport1.sk",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Sport 2 SK",
+      "tvg_id": "Sport2.sk",
+      "group": "SPORTS"
+    },
+    {
+      "name": "LaLiga Hypermotion",
+      "tvg_id": "LaLigaHypermotion.es",
+      "group": "SPORTS"
+    },
+    {
+      "name": "W-Sports",
+      "tvg_id": "WSport.my",
+      "group": "SPORTS"
+    },
+    {
+      "name": "F1 TV",
+      "tvg_id": "F1.TV",
+      "group": "SPORTS"
+    },
+    {
+      "name": "F1 TV 2",
+      "tvg_id": "F1.TV.2",
+      "group": "SPORTS"
+    },
+    {
+      "name": "EuroSport 1",
+      "tvg_id": "Eurosport1.uk",
+      "group": "SPORTS"
+    },
+    {
+      "name": "EuroSPORTS 2",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "NBA TV",
+      "tvg_id": "NBATV.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "MLB Network",
+      "tvg_id": "MLBNetwork.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "ESPN 2",
+      "tvg_id": "ESPN2.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "ESPN 3",
+      "tvg_id": "ESPN3.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "ESPN 4",
+      "tvg_id": "ESPN4.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "ESPN 6",
+      "tvg_id": "ESPN6.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "ESPNEWS",
+      "tvg_id": "ESPNEWS.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "ESPNU",
+      "tvg_id": "ESPNU.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "FOX Sports 1",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "FOX Sports 2",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "FOX Sports 3",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "FS1",
+      "tvg_id": "FOX SPORTS.mx",
+      "group": "SPORTS"
+    },
+    {
+      "name": "FS2",
+      "tvg_id": "FS2.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "FOX Deportes",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "FOX SPORTS PREMIUM",
+      "tvg_id": "FOX SPORTS PREMIUM.mx",
+      "group": "SPORTS"
+    },
+    {
+      "name": "TSN Sports 1",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "TSN Sports 2",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "TSN Sports 3",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "TSN Sports 4",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "TSN Sports 5",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Sony Sports Ten 1",
+      "tvg_id": "SonySportsTen1.in@HD",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Sony Sports Ten 2",
+      "tvg_id": "SonySportsTen2.in@HD",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Sony Sports Ten 3",
+      "tvg_id": "SonySportsTen3.in@HD",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Sony Sports Ten 4",
+      "tvg_id": "SonySportsTen4.in@HD",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Sony Sports Ten 5",
+      "tvg_id": "SonySportsTen5.in@HD",
+      "group": "SPORTS"
+    },
+    {
+      "name": "DAZN RINGSIDE",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Astro Football",
+      "tvg_id": "AstroFootball.my",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Astro Sports Plus",
+      "tvg_id": "AstroSportsPlus.my",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Astro Arena",
+      "tvg_id": "AstroArena.my",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Astro Arena 2",
+      "tvg_id": "AstroArena2.my",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Astro Arena Bola 1",
+      "tvg_id": "AstroArenaBola.my",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Astro Arena Bola 2",
+      "tvg_id": "AstroArenaBola2.my",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Astro Badminton 1",
+      "tvg_id": "AstroBadminton.my",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Astro Badminton 2",
+      "tvg_id": "AstroBadminton2.my",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Astro Cricket",
+      "tvg_id": "AstroCricket.my",
+      "group": "SPORTS"
+    },
+    {
+      "name": "UFC",
+      "tvg_id": "XUMO_99951134",
+      "group": "SPORTS"
+    },
+    {
+      "name": "UFC MMA",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "PFL MMA",
+      "tvg_id": "XUMO_99951203",
+      "group": "SPORTS"
+    },
+    {
+      "name": "GLORY Kickboxing",
+      "tvg_id": "XUMO_99991278",
+      "group": "SPORTS"
+    },
+    {
+      "name": "ONE Championship",
+      "tvg_id": "XUMO_99951530",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Fight Sports",
+      "tvg_id": "FightSports.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Top Fight",
+      "tvg_id": "TopFight",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Rally.tv",
+      "tvg_id": "RallyTV",
+      "group": "SPORTS"
+    },
+    {
+      "name": "MOTOR VISION+",
+      "tvg_id": "98",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Red Bull TV",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "UEFA Champions League",
+      "tvg_id": "UEFAChampionsLeague.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "FIFA+ World Cup",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "BARCA TV",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Real Madrid TV",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "HBO Boxing",
+      "tvg_id": "XUMO_99951469",
+      "group": "SPORTS"
+    },
+    {
+      "name": "HBO Boxing 2",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "WWE Superstar Central",
+      "tvg_id": "",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Swerve Combat",
+      "tvg_id": "XUMO_99991696",
+      "group": "SPORTS"
+    },
+    {
+      "name": "TNA Wrestling Channel",
+      "tvg_id": "XUMO_99991341",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Bahrain Sports 2",
+      "tvg_id": "BahrainSports2.bh",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Oman Sport",
+      "tvg_id": "OmanSport.om",
+      "group": "SPORTS"
+    },
+    {
+      "name": "BBC One",
+      "tvg_id": "BBCOne.uk",
+      "group": "SPORTS"
+    },
+    {
+      "name": "BBC Two",
+      "tvg_id": "BBCTwo.uk",
+      "group": "SPORTS"
+    },
+    {
+      "name": "CBS Sports Golazo Network",
+      "tvg_id": "CBSSportsGolazoNetwork.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "CBS Sports HQ",
+      "tvg_id": "CBSSportsHQ.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "CH7 HD",
+      "tvg_id": "CH7HD.th",
+      "group": "SPORTS"
+    },
+    {
+      "name": "DSPORTS",
+      "tvg_id": "DSPORTS.ar",
+      "group": "SPORTS"
+    },
+    {
+      "name": "DSPORTS 2",
+      "tvg_id": "DSPORTS2.ar",
+      "group": "SPORTS"
+    },
+    {
+      "name": "DSPORTS 3",
+      "tvg_id": "DSPORTSPlus.ar",
+      "group": "SPORTS"
+    },
+    {
+      "name": "FanCode 1",
+      "tvg_id": "FanCode1.in",
+      "group": "SPORTS"
+    },
+    {
+      "name": "FanCode 2",
+      "tvg_id": "FanCode2.in",
+      "group": "SPORTS"
+    },
+    {
+      "name": "KBS N Sports",
+      "tvg_id": "KBSNSports.kr",
+      "group": "SPORTS"
+    },
+    {
+      "name": "NBC Sports NOW",
+      "tvg_id": "NBCSportsNOW.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "NBC Universo",
+      "tvg_id": "Universo.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "NFL Network",
+      "tvg_id": "NFLNetwork.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "NHL Network",
+      "tvg_id": "NHLNetwork.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Telemundo",
+      "tvg_id": "Telemundo.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Tennis Channel",
+      "tvg_id": "TennisChannel.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "TUDN",
+      "tvg_id": "TUDN.mx",
+      "group": "SPORTS"
+    },
+    {
+      "name": "USA Network",
+      "tvg_id": "USANetwork.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "ViX TUDN",
+      "tvg_id": "ViXTUDN.mx",
+      "group": "SPORTS"
+    },
+    {
+      "name": "ESPN",
+      "tvg_id": "ESPN.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "ESPN 5",
+      "tvg_id": "ESPN5.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Star Sports 1",
+      "tvg_id": "StarSports1.in@HD",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Star Sports 2",
+      "tvg_id": "StarSports2.in@HD",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Motorvision TV",
+      "tvg_id": "Motorvision",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Fox Soccer Plus",
+      "tvg_id": "FoxSoccerPlus.us",
+      "group": "SPORTS"
+    },
+    {
+      "name": "J SPORTS 1",
+      "tvg_id": "JSports1.jp",
+      "group": "SPORTS"
+    },
+    {
+      "name": "J SPORTS 2",
+      "tvg_id": "JSports2.jp",
+      "group": "SPORTS"
+    },
+    {
+      "name": "J SPORTS 3",
+      "tvg_id": "JSports3.jp",
+      "group": "SPORTS"
+    },
+    {
+      "name": "J SPORTS 4",
+      "tvg_id": "JSports4.jp",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Sportstars 4",
+      "tvg_id": "Sportstars4.id",
+      "group": "SPORTS"
+    },
+    {
+      "name": "Mentari TV",
+      "tvg_id": "MentariTV.id",
+      "group": "KIDS"
+    },
+    {
+      "name": "Cartoonito HD",
+      "tvg_id": "Cartoonito.uk",
+      "group": "KIDS"
+    },
+    {
+      "name": "Nickelodeon Classics",
+      "tvg_id": "NickelodeonClassics.us",
+      "group": "KIDS"
+    },
+    {
+      "name": "Nickelodeon",
+      "tvg_id": "Nickelodeon.uk",
+      "group": "KIDS"
+    },
+    {
+      "name": "Nicktoons",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "Disney Channel",
+      "tvg_id": "DisneyChannel.us",
+      "group": "KIDS"
+    },
+    {
+      "name": "Disney Junior",
+      "tvg_id": "DisneyJunior.us",
+      "group": "KIDS"
+    },
+    {
+      "name": "CBeebies",
+      "tvg_id": "CBeebies.uk",
+      "group": "KIDS"
+    },
+    {
+      "name": "Moonbug Kids",
+      "tvg_id": "MoonbugKids.uk",
+      "group": "KIDS"
+    },
+    {
+      "name": "Zoomoo",
+      "tvg_id": "ZooMoo.id",
+      "group": "KIDS"
+    },
+    {
+      "name": "Animax Asia",
+      "tvg_id": "Animax.id",
+      "group": "KIDS"
+    },
+    {
+      "name": "BABY SHARK TV",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "Pingfong TV",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "Yu-Gi-Oh!",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "PBS Kids",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "Da Vinci Learning",
+      "tvg_id": "DaVinci.hk",
+      "group": "KIDS"
+    },
+    {
+      "name": "ABC Big Kids All Aussie",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "ABC Cartoons",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "ABC Kids",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "ABC Kids All Aussie",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "ABC Kids Play Music",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "ABC Kids Play School",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "ANIME x HIDIVE",
+      "tvg_id": "6793eaa4bc03978b9bc63db1",
+      "group": "KIDS"
+    },
+    {
+      "name": "BabyFirst",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "Boruto: Naruto Next Generations",
+      "tvg_id": "696997049889f8db34c936c2",
+      "group": "KIDS"
+    },
+    {
+      "name": "Cartoon Network",
+      "tvg_id": "CartoonNetwork.id",
+      "group": "KIDS"
+    },
+    {
+      "name": "Crunchyroll",
+      "tvg_id": "65652f7fc0fc88000883537a",
+      "group": "KIDS"
+    },
+    {
+      "name": "DreamWorks",
+      "tvg_id": "DreamWorks.id",
+      "group": "KIDS"
+    },
+    {
+      "name": "ducktv HD",
+      "tvg_id": "ducktv.sk",
+      "group": "KIDS"
+    },
+    {
+      "name": "ducktv PLUS",
+      "tvg_id": "ducktvPlus.sk",
+      "group": "KIDS"
+    },
+    {
+      "name": "EBS Kids",
+      "tvg_id": "EBSKids.kr",
+      "group": "KIDS"
+    },
+    {
+      "name": "Kartoon Channel!",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "KIDS TV",
+      "tvg_id": "KidsTV.id",
+      "group": "KIDS"
+    },
+    {
+      "name": "Naruto",
+      "tvg_id": "5da0c85bd2c9c10009370984",
+      "group": "KIDS"
+    },
+    {
+      "name": "Nick Jr.",
+      "tvg_id": "NickJr.id",
+      "group": "KIDS"
+    },
+    {
+      "name": "One Piece",
+      "tvg_id": "5f7790b3ed0c88000720b241",
+      "group": "KIDS"
+    },
+    {
+      "name": "Pluto TV Anime",
+      "tvg_id": "5812b7d3249444e05d09cc49",
+      "group": "KIDS"
+    },
+    {
+      "name": "Pluto TV Anime Movies",
+      "tvg_id": "67ed8f7e443f0671bc2b2368",
+      "group": "KIDS"
+    },
+    {
+      "name": "TVOKids",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "VTV HD",
+      "tvg_id": "auto.vtv",
+      "group": "KIDS"
+    },
+    {
+      "name": "MY KIDZ",
+      "tvg_id": "",
+      "group": "KIDS"
+    },
+    {
+      "name": "Disney XD",
+      "tvg_id": "DisneyXD.us",
+      "group": "KIDS"
+    },
+    {
+      "name": "HBO",
+      "tvg_id": "HBO.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "HBO Asia",
+      "tvg_id": "HBO.sg",
+      "group": "MOVIES"
+    },
+    {
+      "name": "HBO Hits",
+      "tvg_id": "HBOHits.sg",
+      "group": "MOVIES"
+    },
+    {
+      "name": "HBO Family",
+      "tvg_id": "HBOFamily.sg",
+      "group": "MOVIES"
+    },
+    {
+      "name": "HBO Signature",
+      "tvg_id": "HBOSignature.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "HBO Signature Asia",
+      "tvg_id": "HBOSignature.sg",
+      "group": "MOVIES"
+    },
+    {
+      "name": "HBO 2",
+      "tvg_id": "HBO2.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "HBO Comedy",
+      "tvg_id": "HBOComedy.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "HBO West",
+      "tvg_id": "HBOWest.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "HBO Zone",
+      "tvg_id": "HBOZone.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Cinemax",
+      "tvg_id": "Cinemax.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Cinemax Asia",
+      "tvg_id": "Cinemax.sg",
+      "group": "MOVIES"
+    },
+    {
+      "name": "HBO 2 Europe",
+      "tvg_id": "HBO",
+      "group": "MOVIES"
+    },
+    {
+      "name": "HBO 3 Europe",
+      "tvg_id": "HBO",
+      "group": "MOVIES"
+    },
+    {
+      "name": "HITS MOVIES",
+      "tvg_id": "HitsMovies.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "AXN",
+      "tvg_id": "AXN.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "STUDIO UNIVERSAL",
+      "tvg_id": "StudioUniversal.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Celestial Movies",
+      "tvg_id": "CelestialMovies.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Celestial Classic Movies",
+      "tvg_id": "CCM.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "tvN",
+      "tvg_id": "tvN.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "tvN Movies",
+      "tvg_id": "tvNMovies.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Thrill",
+      "tvg_id": "Thrill.hk@SD",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Hits",
+      "tvg_id": "HITS.sg@SD",
+      "group": "MOVIES"
+    },
+    {
+      "name": "HITS Now",
+      "tvg_id": "HITSNOW.sg@SD",
+      "group": "MOVIES"
+    },
+    {
+      "name": "KIX",
+      "tvg_id": "KIX.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "ROCK Action",
+      "tvg_id": "ROCKAction.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Star Movies",
+      "tvg_id": "StarMovies.in@HD",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Star Movies Select",
+      "tvg_id": "StarMoviesSelect.in@HD",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Galaxy",
+      "tvg_id": "Galaxy.id@SD",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Galaxy Premium",
+      "tvg_id": "GALAXYPremium.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Zee Bioskop",
+      "tvg_id": "ZeeBioskop.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Bioskop Indonesia",
+      "tvg_id": "BioskopIndonesia.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "ORIGINALS",
+      "tvg_id": "Originals.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Cineedge",
+      "tvg_id": "CineEdge.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "SUPERRIX",
+      "tvg_id": "Superrix.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Uniquest",
+      "tvg_id": "CinemachiXtra.uk@SD",
+      "group": "MOVIES"
+    },
+    {
+      "name": "MGM+",
+      "tvg_id": "MGMPlus.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "MGM+ Hits",
+      "tvg_id": "MGMPlusHits.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "MGM+ Marquee",
+      "tvg_id": "MGMPlusMarquee.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "MGM+ Drive In",
+      "tvg_id": "MGMPlusDriveIn.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Amazon Movies",
+      "tvg_id": "",
+      "group": "MOVIES"
+    },
+    {
+      "name": "ActionMAX HD",
+      "tvg_id": "ActionMAX.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "MoreMAX HD",
+      "tvg_id": "MoreMAX.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "StarMAX",
+      "tvg_id": "StarMAX.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Miramax Film",
+      "tvg_id": "",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Sony Pix",
+      "tvg_id": "SonyPix.in@HD",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Movies Now",
+      "tvg_id": "",
+      "group": "MOVIES"
+    },
+    {
+      "name": "MN+",
+      "tvg_id": "",
+      "group": "MOVIES"
+    },
+    {
+      "name": "MNX HD",
+      "tvg_id": "",
+      "group": "MOVIES"
+    },
+    {
+      "name": "ROMEDY NOW",
+      "tvg_id": "",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Movies Action (1080p)",
+      "tvg_id": "",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Movies Thriller (1080p)",
+      "tvg_id": "",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Action Hits",
+      "tvg_id": "",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Comedy Hits",
+      "tvg_id": "",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Thriller TV",
+      "tvg_id": "",
+      "group": "MOVIES"
+    },
+    {
+      "name": "&TV HD",
+      "tvg_id": "&TV HD",
+      "group": "MOVIES"
+    },
+    {
+      "name": "AMC",
+      "tvg_id": "AMC.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "AMC+",
+      "tvg_id": "AMCPlus.us",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Arirang",
+      "tvg_id": "Arirang.kr",
+      "group": "MOVIES"
+    },
+    {
+      "name": "BBC First",
+      "tvg_id": "BBCFirst.uk",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Buddy Star",
+      "tvg_id": "BuddyStar.id",
+      "group": "MOVIES"
+    },
+    {
+      "name": "MyTime Movie Network",
+      "tvg_id": "",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Rock Entertainment",
+      "tvg_id": "ROCKEntertainment.sg@SD",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Warner TV",
+      "tvg_id": "WarnerTV.ph",
+      "group": "MOVIES"
+    },
+    {
+      "name": "Zee Cinema",
+      "tvg_id": "ZeeCinema.in",
+      "group": "MOVIES"
+    },
+    {
+      "name": "KBS World",
+      "tvg_id": "KBSWorld.kr",
+      "group": "MOVIES"
+    },
+    {
+      "name": "8TV",
+      "tvg_id": "8TV",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "APETITO",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Astro AEC",
+      "tvg_id": "AstroAEC.my",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Astro AOD",
+      "tvg_id": "AstroAOD.my",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Astro Aura",
+      "tvg_id": "AstroAura.my",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Astro Awani",
+      "tvg_id": "AstroAwani.my",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Astro Ceria",
+      "tvg_id": "AstroCeria.my",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Astro Citra",
+      "tvg_id": "AstroCitra.my",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Astro First",
+      "tvg_id": "AstroFirst.my",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Astro Golf",
+      "tvg_id": "831.astro",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Astro Oasis",
+      "tvg_id": "AstroOasis.my",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Astro ONE",
+      "tvg_id": "AstroONE.my",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Astro Rania",
+      "tvg_id": "AstroRania.my",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Astro Ria",
+      "tvg_id": "AstroRia.my",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Astro Tutor TV",
+      "tvg_id": "AstroTutorTV.my",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "AURA",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Berita RTM",
+      "tvg_id": "Berita RTM",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "DRAMA HEBAT",
+      "tvg_id": "xxx",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Drama Hotpot",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Drama Sangat",
+      "tvg_id": "DramaSangat",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Filem Mantap",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "FITRAH",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Jom Ngaji",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "JR.",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "KCM",
+      "tvg_id": "KCM.my",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Lawak Sentral",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "LEAD",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "NTV7",
+      "tvg_id": "NTV7",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Oh My Ceria!",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Pet Club TV",
+      "tvg_id": "PetClub",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "ROLL",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "SNAP",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Sooka Asian",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Sooka Lifestyle",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Sooka Local",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Sooka Movies",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "SUKAN RTM",
+      "tvg_id": "Sukan RTM",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Travel&Taste",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "TV 1",
+      "tvg_id": "TV1",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "TV 2",
+      "tvg_id": "TV2",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "TV 3",
+      "tvg_id": "TV3",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "TV 9",
+      "tvg_id": "TV9",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "TV Okey",
+      "tvg_id": "Okey",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "WeDoTV Amor",
+      "tvg_id": "WeDoTVAmor",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "WeDoTV Big Stories",
+      "tvg_id": "WeDoTVBigStories",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "WeDoTV Movies",
+      "tvg_id": "WeDoTVMovies",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "WeDoTV Sports",
+      "tvg_id": "WeDoTVSports",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "Astro Prima",
+      "tvg_id": "AstroPrima.my",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "FREE MOVIES",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    },
+    {
+      "name": "MYSPORTS",
+      "tvg_id": "",
+      "group": "MALAYSIA"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+name: Auto-Update 24h EPG (epg_now_next.json)
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-epg-now-next
+  cancel-in-progress: false
+
+jobs:
+  update-epg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout aura-tv-assets
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build fresh 24h epg_now_next.json
+        run: python3 scripts/build_epg_now_next.py --m3u epg_channels.json --out epg_now_next.json
+
+      - name: Commit & push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet epg_now_next.json; then
+            git add epg_now_next.json
+            git commit -m "chore(epg): auto-refresh 24h epg_now_next.json [skip ci]"
+            git push origin main
+          fi
+
+      - name: Purge jsDelivr CDN cache
+        continue-on-error: true
+        run: curl -sS -m 15 "https://purge.jsdelivr.net/gh/luthpunk/aura-tv-assets@main/epg_now_next.json" || true
