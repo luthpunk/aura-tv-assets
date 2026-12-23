@@ -1,8 +1,8 @@
 {
-  "versionCode": 114,
-  "versionName": "1.2.8",
+  "versionCode": 115,
+  "versionName": "1.2.9",
   "apkUrl": "https://github.com/luthpunk/aura-tv-assets/releases/download/app-update/aura-tv-release.apk",
-  "sha256": "33a4c0b6746dbe10f7107c59bb8a113af98691fc12a6e2a96cc3f20c0daf4ac6",
-  "fileSize": 7612978,
-  "changelog": "• Perbaikan bug\n• Perbaikan performa\n• Perbaikan event\n• Penambahan PiP portrait\n• Penambahan pilihan server di player"
+  "sha256": "96398ea5e3b415045114450caa3cb213ef2b2399a290f85f753e57a4265c36e9",
+  "fileSize": 7600192,
+  "changelog": "• Perbaikan bug\n• Optimasi kecepatan aplikasi, dan lock server pilihan\n• Penyesuaian antarmuka dan menu pengaturan\n• Penambahan EPG, audio mono, sub, timer\n• Dan lainnya"
 }
